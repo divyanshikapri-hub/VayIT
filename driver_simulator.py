@@ -43,3 +43,4 @@ while True:
         positions[shuttle_id] = (pos + 1) % len(route)
 
     time.sleep(4)
+
